@@ -1,0 +1,19 @@
+/public/
+/resources/
+/.hugo_build.lock
+/.backups/
+
+# Local backups and trial-only files
+*.bak
+/LOCAL-TRIAL.md
+/PAPERMOD-TRIAL.md
+/themes/ananke/
+/themes/archie/
+/themes/PaperMod/
+/assets/ananke/
+# Machine-local settings and credentials
+**/.agents/
+**/.aws/
+**/.codex/
+.env
+.env.*

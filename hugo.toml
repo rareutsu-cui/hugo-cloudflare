@@ -1,0 +1,13 @@
+baseURL = 'http://localhost:1414/'
+languageCode = 'ja-jp'
+defaultContentLanguage = 'ja'
+title = '作品展示場'
+theme = 'PaperMod-compatible-0154'
+hasCJKLanguage = true
+
+[params]
+  description = 'アルベローネをはじめとする公開作品の展示場。'
+  background_color_class = 'bg-near-black'
+  custom_css = ['exhibition.css']
+  [params.ananke]
+    show_recent_posts = false
