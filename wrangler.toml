@@ -1,0 +1,9 @@
+name = "hugo-cloudflare"
+compatibility_date = "2026-11-26"
+
+[assets]
+directory = "./public"
+not_found_handling = "404-page"
+
+[build]
+command = "hugo --baseURL /"
