@@ -1,0 +1,7 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+headerbar:not(:backdrop),
+.titlebar:not(:backdrop) {
+    background-image: none;
+    background-color: #245a81;
+    color: #f7f7f7;
+}

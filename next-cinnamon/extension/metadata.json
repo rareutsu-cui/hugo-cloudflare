@@ -1,0 +1,10 @@
+{
+  "uuid": "next-panel-gaps@rareutsu",
+  "name": "NeXT Panel Gaps",
+  "description": "Experimental NeXT-inspired collapsible panels for Cinnamon 6.4 X11. MENU and clock remain visible.",
+  "cinnamon-version": [
+    "6.4"
+  ],
+  "version": 13,
+  "url": "https://github.com/rareutsu-cui"
+}

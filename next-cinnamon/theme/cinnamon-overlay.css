@@ -1,0 +1,27 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+#panel.panel-bottom {
+    background-color: transparent;
+    background-gradient-direction: none;
+    border: none;
+    box-shadow: none;
+}
+#panelLeft, #panelCenter, #panelRight {
+    background-color: #303030;
+    border: 1px solid #151515;
+    border-top-color: #707070;
+    border-left-color: #606060;
+    border-radius: 2px;
+    margin: 2px 0;
+}
+.grouped-window-list-item-box {
+    min-width: 36px;
+    margin-left: 2px;
+    margin-right: 2px;
+}
+.workspace-button {
+    min-width: 28px;
+    margin-left: 2px;
+    margin-right: 2px;
+}
+.workspace-graph { spacing: 4px; }
+.workspace-graph .workspace { min-width: 28px; }
