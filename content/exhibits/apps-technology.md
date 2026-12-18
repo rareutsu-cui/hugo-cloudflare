@@ -16,3 +16,7 @@ summary = '制作したアプリと技術成果の展示スペース。'
 展示する成果の紹介と正式リンクは、確認後に掲載します。
 
 [展示場トップへ戻る](/)
+
+## NeXT-Cinnamon
+
+[NeXT-Cinnamon v13 を見る]({{< relref "/exhibits/next-cinnamon.md" >}})
