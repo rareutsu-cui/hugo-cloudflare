@@ -1,19 +1,40 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>サイト準備中</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeXT-Cinnamon</title>
+<style>
+body { margin:0; background:#252525; color:#eee; font-family:sans-serif; line-height:1.8 }
+main { max-width:900px; margin:auto; padding:24px }
+header,footer { background:#353535; padding:12px 24px; border-bottom:2px solid #555 }
+a { color:#9bcdf4 }
+img { width:100%; height:auto; border:1px solid #666 }
+section { margin:32px 0 }
+</style>
 </head>
 <body>
-  <main>
-    <h1>サイト準備中</h1>
-    <p>現在、静的コンテンツの整理・再配置を進めています。</p>
-    <p>公開まで、しばらくお待ちください。</p>
-    <p>
-      更新中のサイト：
-      <a href="https://rareu2tsu.f5.si/">XREAサイト</a>
-    </p>
-  </main>
+<header><strong>NeXT-Cinnamon</strong></header>
+<main>
+<h1>NeXT-Cinnamon v13</h1>
+<p>Ubuntu CinnamonをNeXT風に調整する実験的なパネル拡張。</p>
+<img src="{{ "next-raccoon-graphite.png" | relURL }}" alt="NeXT風の壁紙">
+<section>
+<h2>主な機能</h2>
+<ul>
+<li>パネルの折りたたみと展開</li>
+<li>ページャーの独立配置</li>
+<li>パネルの透明な隙間でクリック透過</li>
+</ul>
+</section>
+<section>
+<h2>ダウンロード</h2>
+<p><a href="{{ "downloads/next-cinnamon-v13.zip" | relURL }}">v13 配布ZIP</a></p>
+<p><a href="{{ "downloads/install-next-panel-gaps-v13.py" | relURL }}">インストーラー</a></p>
+<p><a href="{{ "downloads/next-cinnamon-making.md" | relURL }}">制作・導入記録</a></p>
+</section>
+<p>検証環境は Cinnamon 6.4.13、Muffin 6.4.1、Nemo 6.4.5、X11、単一画面。</p>
+</main>
+<footer>NeXT-Cinnamon · v13</footer>
 </body>
 </html>
