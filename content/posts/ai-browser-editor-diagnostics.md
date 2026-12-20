@@ -24,9 +24,11 @@ Codex画面で同じ処理が使えるかは未確認。ClaudeやMuseは入力�
 
 診断では文章の入力や送信を行わない。未選択のAIを起動することもない。ボタンが無効でも、入力が空なら正常な場合がある。
 
-型検査、画面ビルド、模擬DOMによる診断テスト5件は通過した。Rust側のビルドとLinux実機のWebViewでの動作は未確認。今回の試作は送信成功までを保証するものではない。
+型検査、画面ビルド、模擬DOMによる診断テスト5件は通過した。GitHub ActionsのUbuntu 24.04でRustテストとdebビルド、チェックサム照合も成功した。Linux実機のWebViewでの動作は未確認。今回の試作は送信成功までを保証するものではない。
 
 [開発ブランチ](https://github.com/rareutsu-cui/AI-Browser/tree/feature/chatgpt-send-diagnostics)
+
+[Linuxビルド結果](https://github.com/rareutsu-cui/AI-Browser/actions/runs/50582779863)
 
 ## 次に確認すること
 
