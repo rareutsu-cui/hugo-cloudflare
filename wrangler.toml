@@ -6,4 +6,4 @@ directory = "./public"
 not_found_handling = "404-page"
 
 [build]
-command = "hugo --baseURL /"
+command = "sh scripts/build.sh"

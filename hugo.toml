@@ -1,4 +1,4 @@
-baseURL = 'http://localhost:1414/'
+baseURL = 'https://hugo-cloudflare.rareutsu.workers.dev/'
 languageCode = 'ja-jp'
 defaultContentLanguage = 'ja'
 title = '作品展示場'
@@ -6,8 +6,26 @@ theme = 'PaperMod-compatible-0154'
 hasCJKLanguage = true
 
 [params]
-  description = 'アルベローネをはじめとする公開作品の展示場。'
-  background_color_class = 'bg-near-black'
-  custom_css = ['exhibition.css']
-  [params.ananke]
-    show_recent_posts = false
+  description = 'rareutsuの小説、アプリ、Linuxでの制作と実験を紹介する展示場。'
+  author = 'rareutsu'
+  defaultTheme = 'dark'
+  disableThemeToggle = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  mainSections = ['posts']
+
+[params.assets]
+  theme_color = '#25292d'
+
+[[menus.main]]
+  name = '展示'
+  url = '/'
+  weight = 10
+[[menus.main]]
+  name = '制作記録'
+  url = '/posts/'
+  weight = 20
+[[menus.main]]
+  name = 'XREAサイト'
+  url = 'https://rareu2tsu.f5.si/'
+  weight = 30

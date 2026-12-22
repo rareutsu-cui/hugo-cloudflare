@@ -1,19 +1,33 @@
-<!doctype html>
-<html lang="ja">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>サイト準備中</title>
-</head>
-<body>
-  <main>
-    <h1>サイト準備中</h1>
-    <p>現在、静的コンテンツの整理・再配置を進めています。</p>
-    <p><a href="{{ with .Site.GetPage "/posts/ai-browser-editor-diagnostics" }}{{ .RelPermalink }}{{ end }}">AI-Browser エディターの送信診断を試作する</a></p>
-    <p>
-      更新中のサイト：
-      <a href="https://rareu2tsu.f5.si/">XREAサイト</a>
-    </p>
-  </main>
-</body>
-</html>
+{{ define "main" }}
+<section class="exhibition-hero" aria-labelledby="exhibition-title">
+  <p class="exhibition-label">RAREUTSU / WORKS</p>
+  <h1 id="exhibition-title">つくったものを、ひとつずつ。</h1>
+  <p class="exhibition-lead">小説を書く。アプリを試す。Linuxの作業環境を整える。<br>ここは、制作したものと、その過程を紹介する展示場です。</p>
+  <img class="exhibition-main-image" src="{{ "images/exhibition/01-exhibition-main-v1.webp" | relURL }}" alt="本・アプリ・技術成果を並べた展示場の紹介用イメージ" width="1536" fetchpriority="high">
+  <p class="exhibition-caption">紹介用に生成したイメージです。実際のアプリ画面や作品表紙ではありません。</p>
+</section>
+<div class="post-content exhibition-intro">{{ .Content }}</div>
+<section class="exhibition-list" aria-labelledby="exhibition-list-title">
+  <h2 id="exhibition-list-title">展示作品</h2>
+  {{ range (where site.RegularPages "Section" "exhibits").ByWeight }}
+  {{ if ne .File.ContentBaseName "apps-technology" }}
+  <article class="exhibit-card">
+    {{ with .Params.exhibitImage }}<img src="{{ . | relURL }}" alt="{{ $.Site.Title }}の紹介用イメージ" loading="lazy">{{ end }}
+    <div class="exhibit-body">
+      <p class="exhibition-label">{{ .Params.exhibitLabel }}</p>
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      <p>{{ .Description | default .Summary | plainify }}</p>
+      <div class="exhibit-links"><a href="{{ .RelPermalink }}">紹介を読む →</a>{{ with .Params.externalURL }}<a href="{{ . }}">公開サイトへ ↗</a>{{ end }}</div>
+    </div>
+  </article>
+  {{ end }}
+  {{ end }}
+</section>
+<section class="exhibition-records" aria-labelledby="records-title">
+  <h2 id="records-title">制作の記録</h2>
+  {{ range first 3 (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+    <p><a href="{{ .RelPermalink }}">{{ .Title }} →</a></p>
+  {{ end }}
+  <p><a href="{{ "posts/" | relURL }}">記録の一覧へ →</a></p>
+</section>
+{{ end }}

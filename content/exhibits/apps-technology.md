@@ -1,22 +1,18 @@
 +++
 title = 'アプリ・技術成果'
-summary = '制作したアプリと技術成果の展示スペース。'
+summary = 'Linuxで制作・検証したアプリとデスクトップ環境。'
 +++
 
-![アプリ画面を表現したタブレットと精密な幾何学造形の展示イメージ](/images/exhibition/03-apps-technology-v1.webp)
+Linux上で制作・検証しているアプリと、作業環境の紹介です。
 
-## 展示について
+## AI-Browser：Linux版・独自ビルド
 
-制作したアプリや技術成果の概要を紹介し、それぞれの公開先へ案内する展示スペースです。
-
-この画像は紹介用の仮イメージです。実際のアプリ画面や製品の仕様を示すものではありません。
-
-## 公開先
-
-展示する成果の紹介と正式リンクは、確認後に掲載します。
-
-[展示場トップへ戻る](/)
+[紹介を読む]({{< relref "/exhibits/ai-browser.md" >}}) · [公開サイトへ](https://ai-browser-linux.pages.dev/)
 
 ## NeXT-Cinnamon
 
-[NeXT-Cinnamon v13 を見る]({{< relref "/exhibits/next-cinnamon.md" >}})
+[紹介を読む]({{< relref "/exhibits/next-cinnamon.md" >}}) · [公開サイトへ](https://next-cinnamon-site.pages.dev/)
+
+![アプリ・技術成果の紹介用イメージ](/images/exhibition/03-apps-technology-v1.webp)
+
+この画像は紹介用に生成したイメージです。実際のアプリ画面ではありません。

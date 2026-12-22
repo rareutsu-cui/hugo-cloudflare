@@ -1,0 +1,36 @@
+/* Additions to the existing PaperMod theme; no external fonts or scripts. */
+:root, html[data-theme="dark"] {
+  --theme: #25292d; --entry: #30363b; --primary: #f0f2f4;
+  --secondary: #bac3ca; --content: #dde3e8; --border: #48535c;
+  --code-bg: #30363b; --code-block-bg: #1d2226; --main-width: 900px;
+}
+body { font-family: system-ui, -apple-system, "Noto Sans CJK JP", sans-serif; }
+.header { border-bottom: 1px solid var(--border); background: #292e33; }
+.header-nav { max-width: 1040px; }
+.main { padding-top: 42px; }
+a:focus-visible, button:focus-visible { outline: 3px solid #9cc9ed; outline-offset: 5px; }
+.post-content a, .exhibition-records a, .exhibition-footer-nav a { color: #a8d3f3; }
+.exhibition-label { color: #b0d4ee; letter-spacing: .13em; font-size: 12px; font-weight: 650; margin-bottom: 14px; }
+.exhibition-hero h1 { font-size: clamp(28px, 5vw, 44px); line-height: 1.45; letter-spacing: .02em; }
+.exhibition-lead { color: var(--secondary); font-size: 17px; line-height: 1.9; margin: 20px 0 28px; }
+.exhibition-main-image { width: 100%; height: auto; max-height: 340px; object-fit: cover; border: 1px solid var(--border); border-radius: 6px; }
+.exhibition-caption { color: var(--secondary); font-size: 12px; margin: 9px 0 28px; }
+.exhibition-intro { font-size: 16px; margin-bottom: 44px; }
+.exhibition-list h2, .exhibition-records h2 { font-size: 24px; margin-bottom: 22px; }
+.exhibit-card { display: grid; grid-template-columns: 220px minmax(0, 1fr); margin-bottom: 24px; background: var(--entry); border: 1px solid var(--border); border-top-color: #66737d; border-radius: 6px; overflow: hidden; }
+.exhibit-card > img { width: 100%; height: 100%; min-height: 225px; object-fit: cover; }
+.exhibit-body { padding: 26px; }
+.exhibit-body h3 { font-size: 23px; line-height: 1.5; margin-bottom: 12px; }
+.exhibit-body > p:not(.exhibition-label) { color: var(--secondary); font-size: 15px; line-height: 1.9; }
+.exhibit-links { display: flex; gap: 12px 20px; flex-wrap: wrap; margin-top: 20px; font-size: 14px; }
+.exhibit-links a { color: #b8def9; border-bottom: 1px solid #7297b2; padding-bottom: 3px; }
+.exhibition-records { border-top: 1px solid var(--border); margin-top: 48px; padding-top: 30px; }
+.exhibition-records p { margin: 16px 0; font-size: 16px; }
+.exhibition-footer-nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px 24px; margin: 0 auto 32px; padding: 0 24px; font-size: 13px; }
+@media (max-width: 600px) {
+  .main { padding-top: 26px; }
+  .exhibit-card { grid-template-columns: 1fr; }
+  .exhibit-card > img { min-height: 0; height: 180px; }
+  .exhibit-body { padding: 22px; }
+  .exhibition-lead br { display: none; }
+}
