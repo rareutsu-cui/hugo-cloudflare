@@ -13,7 +13,8 @@ externalURL = 'https://ai-browser-linux.pages.dev/'
 
 ## 制作と検証
 
-[AI各タブの送信診断を試作する]({{< relref "/posts/ai-browser-editor-diagnostics.md" >}})
+- [全AIの送信確認と、2.0.4-3に向けた見直し]({{< relref "/posts/ai-browser-linux-verification.md" >}})
+- [AI各タブの送信診断を試作する]({{< relref "/posts/ai-browser-editor-diagnostics.md" >}})
 
 配布物や対応状況は専用サイトで確認できます。各AIサービスのログインや画面構成によって動作が異なるため、制作記録には確認できた範囲と未確認の点を記載しています。
 
